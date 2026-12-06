@@ -29,4 +29,4 @@ Zestawienie ukończonych szkoleń i certyfikatów potwierdzających kompetencje 
 * **Organizator:** Google / Coursera ([Weryfikacja certyfikatu](https://coursera.org/verify/MRJN4ZJ4ZMJS))
 * **Zakres praktyczny:** Cykl życia danych w organizacji, strukturyzacja, czyszczenie danych (*Data Cleaning*), praca z arkuszami kalkulacyjnymi i bazami SQL oraz podejmowanie decyzji opartych na metrykach (*Data-Driven Decision Making*).
 
-<img width="900" alt="Certyfikat Google – Foundations Data Data Everywhere" src="https://github.com/user-attachments/assets/e4eeeb00-01a7-4005-993f-22a588dc7d7b" />
+<img width="900" alt="Certyfikat Google – Foundations Data Data Everywhere" src="https://github.com/user-attachments/assets/e4eeeb00-01a7-4005-9484-5ce0e9729aba" />
